@@ -1,0 +1,16 @@
+sessions/
+*.session
+*.session-journal
+state.json
+accounts.json
+admins.json
+autoreply.json
+autogif.json
+autoreact.json
+bot.log
+saved_gif.mp4
+saved_banner.jpg
+saved_banner.txt
+__pycache__/
+*.pyc
+.env
